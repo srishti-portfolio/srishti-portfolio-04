@@ -17,7 +17,7 @@
     <meta property="og:image:alt" content="Srishti, Portfolio">
     <meta name="twitter:card" content="summary_large_image">
 
-    <!-- Every time the site opens: hide the hero lines until the typing animation starts (see js/site.js) -->
+    
     <script>
       (function () {
         try {
@@ -42,9 +42,6 @@
 
     <style>
 
-      /*======================================
-      //--//-->   PHONE MENU ICON (three lines, drawn with CSS)
-      ======================================*/
       .menu-icon {
         position: relative;
         display: inline-block;
@@ -68,9 +65,7 @@
       .menu-icon::before { top: -6px; }
       .menu-icon::after { top: 6px; }
 
-      /*======================================
-      //--//-->   ABOUT
-      ======================================*/
+     
 
       .about-mf .box-shadow-full {
         padding-top: 4rem;
@@ -99,9 +94,7 @@
       }
 
 
-      /*======================================
-      //--//-->   HOME (photo on the left)
-      ======================================*/
+      
       .hero-simple {
         min-height: 100vh;
         display: flex;
@@ -150,7 +143,7 @@
       }
 
 
-      /* Typing animation (first visit only) */
+      
       .type-intro #hero-title,
       .type-intro #hero-role { visibility: hidden; }
       .typing-caret {
@@ -164,12 +157,8 @@
       }
       @keyframes caret-blink { 50% { opacity: 0; } }
 
-
-      /*======================================
-      //--//-->   SKILLS (flip cards)
-      //  Front = heading, back = list of skills.
-      //  Flips only when clicked / tapped (or Enter on the keyboard).
-      ======================================*/
+       
+    
       .flip-card {
         width: 100%;
         perspective: 1200px;
@@ -177,7 +166,7 @@
         outline: none;
       }
       .flip-inner {
-        display: grid;            /* both faces share one cell, so the card is as tall as the bigger face */
+        display: grid;            
         height: 100%;
         transition: transform 0.7s cubic-bezier(.4, .2, .2, 1);
         transform-style: preserve-3d;
@@ -241,10 +230,8 @@
         .flip-inner { transition: none; }
       }
 
-
-      /*======================================
-      //--//-->   "HAVE A QUESTION?" POPUP FORM
-      ======================================*/
+      /*form*/
+		
       .qmodal {
         position: fixed;
         inset: 0;
@@ -329,9 +316,7 @@
       }
 
 
-      /*======================================
-      //--//-->   CERTIFICATIONS
-      ======================================*/
+     /*certificates*/
       .cert-card {
         background: var(--pink-light);
         border-left: 4px solid var(--burgundy);
@@ -357,9 +342,8 @@
       }
 
 
-      /*======================================
-      //--//-->   PROJECTS: magic pumpkin portal
-      ======================================*/
+      /*project*/
+		
       .pumpkin-portal {
         display: inline-flex;
         flex-direction: column;
@@ -438,9 +422,7 @@
       }
 
 
-      /*======================================
-      //--//-->   PROJECTS MENU DROPDOWN
-      ======================================*/
+      
       .has-dropdown { position: relative; }
       .nav-caret {
         display: inline-block;
@@ -520,14 +502,12 @@
       }
 
 
-      /*======================================
-      //--//-->   RESUME
-      ======================================*/
+      /*resume*/
       .resume-wrap ul { padding-left: 1.1rem; margin-bottom: 0; }
       .resume-wrap ul li { margin-bottom: 6px; }
 
 
-      /* project image zoom effect */
+      
 
       .zoom-effect {
         overflow: hidden;
@@ -539,10 +519,8 @@
       }
 
 
-      /*======================================
-      //--//-->   WITCH CURSOR
-      //  The numbers "3 17" are the click point (tip of the broom handle).
-      ======================================*/
+      /*cursor*/
+		
       html, body, * {
         cursor: url("images/witch-cursor.svg") 3 17, auto !important;
       }
@@ -568,7 +546,7 @@
 	          <li class="nav-item"><a href="#skills-section" class="nav-link"><span>Skills</span></a></li>
 	          <li class="nav-item has-dropdown">
 	            <a href="#project-section" class="nav-link" aria-haspopup="true"><span>Projects <i class="nav-caret" aria-hidden="true"></i></span></a>
-	            <!-- Hover menu: "Data Analytics" opens projects.html with the magic animation -->
+	            
 	            <ul class="nav-dropdown">
 	              <li><a href="projects.html" data-portal><span class="nd-star" aria-hidden="true">&#10022;</span> Data Analytics</a></li>
 	            </ul>
@@ -583,7 +561,7 @@
 	  <section id="home-section" class="hero hero-simple">
       <div class="container">
         <div class="row align-items-center">
-          <!-- Profile picture (left, circular) -->
+          
           <div class="col-md-5 col-lg-4 text-center ftco-animate">
             <div class="hero-photo">
               <img src="images/srishti.jpg" alt="Srishti">
@@ -623,7 +601,7 @@
 					<h2 class="mb-4">Skills</h2>
 				</div>
 			</div>
-			<!-- Flip cards: the front shows the heading, clicking flips to the list of skills -->
+			
 			<div class="row justify-content-center">
 
 				<div class="col-md-6 col-lg-4 d-flex ftco-animate">
@@ -772,7 +750,7 @@
                   <path d="M92 70 Q86 100 92 140" stroke="rgba(241,225,227,0.45)" stroke-width="5" stroke-linecap="round" fill="none"/>
                   <path d="M40 96 Q35 118 42 142" stroke="rgba(241,225,227,0.3)" stroke-width="4" stroke-linecap="round" fill="none"/>
                 </g>
-                <!-- stem, leaf and curly vine -->
+                
                 <path d="M104 58 Q100 36 112 18 L124 22 Q114 38 118 58 Z" fill="#B8862B" stroke="#7A5718" stroke-width="2" stroke-linejoin="round"/>
                 <path d="M120 48 q20 -26 46 -16 q-14 24 -46 16Z" fill="#D7A7B1" stroke="#A86C78" stroke-width="1.5"/>
                 <path d="M136 42 q10 -6 22 -8" stroke="#A86C78" stroke-width="1.2" fill="none"/>
